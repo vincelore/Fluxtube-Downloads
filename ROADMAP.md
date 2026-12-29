@@ -6,8 +6,8 @@ These plans may change. Unless stated otherwise, there are no confirmed release 
 
 ## Planned
 
-- **More interface languages**
-  Make FluxTube easier to use for more people.
+- **Complete interface redesign**
+  Give FluxTube its own visual identity with custom navigation, colors, typography, icons and video browsing screens. Keep a familiar, easy-to-use layout while moving away from YouTube’s appearance.
 
 - **Accessibility improvements**
   Improve keyboard navigation, readability and screen reader support.

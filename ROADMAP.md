@@ -20,6 +20,9 @@ These plans may change. Unless stated otherwise, there are no confirmed release 
 
 ## Under Consideration
 
+- **Privacy-focused edition**
+  Explore an optional edition for privacy-conscious users, with no FluxTube telemetry, temporary browsing sessions, automatic cookie and history cleanup, minimal local storage, and clear controls over network connections.
+
 - **Customizable keyboard shortcuts**
   Set your own shortcuts for common actions.
 
